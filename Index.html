@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>산업·통상 정책 브리프</title>
+    <style>
+        /* 기본 설정 */
+        :root { --primary-color: #002c5f; --accent-color: #e67e22; --bg-gray: #f8f9fa; }
+        body { font-family: 'Pretendard', 'Malgun Gothic', sans-serif; margin: 0; background-color: var(--bg-gray); color: #333; }
+        
+        /* 헤더 & 네비게이션 */
+        header { background: var(--primary-color); color: white; padding: 40px 20px; text-align: center; }
+        nav { background: #fff; border-bottom: 2px solid #ddd; position: sticky; top: 0; text-align: center; padding: 10px 0; }
+        nav a { text-decoration: none; color: #333; font-weight: bold; margin: 0 20px; }
+        nav a:hover { color: var(--accent-color); }
+
+        /* 레이아웃 컨테이너 */
+        .container { max-width: 1100px; margin: 20px auto; padding: 0 20px; display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+
+        /* 뉴스 카드 스타일 */
+        .main-content, .sidebar { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        h2 { border-left: 5px solid var(--primary-color); padding-left: 10px; font-size: 1.5rem; }
+        
+        .article { margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+        .article h3 { color: var(--primary-color); margin-top: 0; }
+        .tag { background: #eee; padding: 3px 8px; border-radius: 4px; font-size: 0.8rem; color: #666; }
+
+        /* 통계 요약 박스 */
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+        .stat-card { background: #f0f4f8; padding: 15px; border-radius: 5px; text-align: center; }
+        .stat-card span { display: block; font-size: 0.9rem; color: #555; }
+        .stat-card strong { font-size: 1.2rem; color: var(--accent-color); }
+
+        /* 버튼 스타일 */
+        .btn-link { display: inline-block; margin-top: 10px; color: var(--primary-color); font-weight: bold; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>산업·통상 정책 브리프</h1>
+        <p>35년 정책 전문가의 시선으로 분석하는 글로벌 산업 트렌드</p>
+    </header>
+
+    <nav>
+        <a href="#">홈</a>
+        <a href="#">국내외 통계</a>
+        <a href="#">정책 전망</a>
+        <a href="#">기관 자료실</a>
+    </nav>
+
+    <div class="container">
+        <main class="main-content">
+            <h2>최신 정책 분석</h2>
+            <article class="article">
+                <span class="tag">정책 전망</span>
+                <h3>2026년 반도체 공급망 재편과 한국의 대응 전략</h3>
+                <p>글로벌 통상 환경이 급변함에 따라 국내 반도체 산업이 직면한 기회와 위기 요인을 분석합니다...</p>
+                <a href="#" class="btn-link">상세 보기 →</a>
+            </article>
+
+            <article class="article">
+                <span class="tag">해외 동향</span>
+                <h3>EU 탄소중립 장벽, 우리 수출 기업에 미칠 영향</h3>
+                <p>유럽 연합의 새로운 환경 규제가 국내 제조업에 미치는 영향과 대응 가이드를 제시합니다.</p>
+                <a href="#" class="btn-link">상세 보기 →</a>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <h2>주요 산업 지표</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span>수출 증가율</span>
+                    <strong>+4.2%</strong>
+                </div>
+                <div class="stat-card">
+                    <span>제조업 가동률</span>
+                    <strong>78.5%</strong>
+                </div>
+            </div>
+
+            <h2 style="margin-top: 40px;">타 기관 자료</h2>
+            <ul style="padding-left: 15px; font-size: 0.9rem; line-height: 2;">
+                <li><a href="https://www.motie.go.kr" target="_blank">산업통상자원부 보도자료</a></li>
+                <li><a href="#">2025 글로벌 경제 전망 (PDF)</a></li>
+                <li><a href="#">KOTRA 해외시장 뉴스</a></li>
+            </ul>
+        </aside>
+    </div>
+
+</body>
+</html>
